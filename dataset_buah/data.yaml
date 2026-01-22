@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Malus-Domestica', 'apple', 'banana', 'orange', 'pisang']
+
+roboflow:
+  workspace: sitaa
+  project: deteksi-buah-apel
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sitaa/deteksi-buah-apel/dataset/2
